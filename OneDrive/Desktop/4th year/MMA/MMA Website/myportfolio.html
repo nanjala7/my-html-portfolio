@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,intial-scale1.0">
+	<title>my website</title>
+	<link rel="stylesheet"  href="style.css">
+	
+	<script src="https://kit.fontawesome.com/493d4b0bd8.js" crossorigin="anonymous"></script>
+	<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+	</head>
+	<body>
+
+	<section class="heading">
+		
+
+		<nav>
+			<h2>CLAUDIA KUDWOLI</h2>
+			<div class="nav-links" >
+				<i class="fa fa-times" ></i>
+				<ul>
+					<li><a href="main page.html">HOME</a></li>
+					<li><a href="portfolio.html">PORTFOLIO</a></li>
+					<li><a href="about.html">ABOUT</a></li>
+					<li><a href="">CONTACT</a></li>
+				</ul>
+			</div>
+			<i class="fa fa-bars" onclick="showMenu()"></i>
+		</nav>
+		<div class="text-box">
+			<h1>CLAUDIA NANJALA</h1>
+			<p> The best and most beautiful things in the world cannot be seen or even touched.They must be felt with the heart. <br>~ Helen keller</p>
+			<div >
+				<button type="button"><a href="about.html"><span></span>find out</button></a>
+			</div>
+			
+		</div>
+	</section>
+      <!--home-->
+      <section id="home">
+      	<div class="home-box">
+      		<div class="home">
+      	<h2> Hi it's Claudia</h2>
+      	<p>I'm a creative and passionate about things that could impact the world and make it a better place. I’m currently a student at Strathmore University pursuing Bachelor of Business and Information Technology. My belief that technology can help solve problems and make the world a more comfortable place to leave in drew  me to study the course. I’m excited to continue with this course and to see what the future holds for me, and challenges brought out pursuing this career and facing them.</p>
+      	</div>
+      	<div class="home-img">
+      		<img src="home img.jpg">
+      	</div>
+      	</div>
+
+      </section>
+      <section class="footer">
+      	<div class="icons">
+      		<i class="fas fa-envelope-open-text"></i>
+      		
+      		<i class="fab fa-whatsapp"></i>
+      		<i class="fab fa-instagram"></i>
+      		<i class="fab fa-facebook"></i>
+      		</div>
+      		<p>made by Claudia with<i class="fas fa-heart"></i></p>
+      	
+      </section>
+      
+
+
+	<!--javaScript-->
+
+<script >
+	
+	var navLinks=document.getElementById(navLinks);
+	function showMenu(){
+		navLinks.style.right="0";
+	}
+	function hideMenu(){
+		navLinks.style.right="-200px";
+	}
+
+</script>
+</body>
+</html>
